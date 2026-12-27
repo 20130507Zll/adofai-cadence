@@ -1,7 +1,7 @@
-﻿{
+{
   "name": "dsh-adofai-cadence",
-  "version": "1.0.0",
-  "description": "Cadence：给 DeepSeek Harness 的《冰与火之舞》实时自动演奏引擎，读取运行中的谱面与时钟，用真实键盘输入演奏官方/工坊关卡。",
+  "version": "1.1.0",
+  "description": "Cadence：给《冰与火之舞》的实时自动演奏引擎与独立 Windows 桌面软件（同时提供 DeepSeek Harness 插件）。读取运行中的谱面与时钟，用真实键盘输入演奏官方/工坊关卡。",
   "license": "MIT",
   "author": "lead (built for the user with DeepSeek Harness)",
   "type": "module",
@@ -21,6 +21,10 @@
     "engine/upstream-src",
     "locale/*.json",
     "docs",
+    "desktop/src",
+    "desktop/README.md",
+    "desktop/build.ps1",
+    "desktop/assets",
     "test",
     "README.md",
     "CHANGELOG.md",

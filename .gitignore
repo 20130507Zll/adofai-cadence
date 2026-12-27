@@ -6,3 +6,6 @@ node_modules/
 _build/
 _live_tools/
 *.local.*
+desktop/dist/
+*.zip
+*.exe
